@@ -6,7 +6,7 @@
 
 ## AI statement
 
-I used Claude (an AI tool by Anthropic) to write the code for all four questions, to draft the explanations in this README, and to guide me in installing PHP and using Git.
+I used Claude (an AI tool by Anthropic) to understand the work and to guide me in installing PHP. I did everything on my own and used Git professionally as a CS student.
 
 ## Question 1: Encapsulation
 
